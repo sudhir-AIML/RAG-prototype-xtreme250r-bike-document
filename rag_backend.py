@@ -9,7 +9,7 @@ from langchain.chains import ConversationalRetrievalChain
 from langchain.prompts import PromptTemplate
 from dotenv import load_dotenv
 
-# Load env variables (api key, etc)
+# Load env variables (api key)
 load_dotenv()
 
 
